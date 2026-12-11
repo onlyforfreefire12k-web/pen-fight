@@ -35,7 +35,7 @@ if OWNER_ID:
 # ---------------------------------------------------------------------------
 # Pen Fight (main game)
 MINI_APP_URL = os.getenv(
-    "MINI_APP_URL", "http://t.me/UyehdbBOt/QuserWorld"
+    "MINI_APP_URL", "https://t.me/BadmintonPvpGameBot/Badminton"
 )
 
 # Draw & Drop (second game)
