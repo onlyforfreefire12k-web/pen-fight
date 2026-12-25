@@ -40,12 +40,12 @@ MINI_APP_URL = os.getenv(
 
 # Draw & Drop (second game)
 DRAW_DROP_URL = os.getenv(
-    "DRAW_DROP_URL", "https://t.me/Penfightgamebot/drawanddrop"
+    "DRAW_DROP_URL", "https://example.com"
 )
 
 # Snake & Ladders (third game)
 SNAKE_LADDERS_URL = os.getenv(
-    "SNAKE_LADDERS_URL", "https://t.me/Penfightgamebot/snakeandladders"
+    "SNAKE_LADDERS_URL", "https://example.com"
 )
 
 # ---------------------------------------------------------------------------
