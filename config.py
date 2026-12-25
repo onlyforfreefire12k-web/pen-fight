@@ -35,7 +35,7 @@ if OWNER_ID:
 # ---------------------------------------------------------------------------
 # Pen Fight (main game)
 MINI_APP_URL = os.getenv(
-    "MINI_APP_URL", "https://t.me/dehudHEUFbot/myapp"
+    "MINI_APP_URL", "https://t.me/PenfightGamebot/PenfightGame"
 )
 
 # Draw & Drop (second game)
