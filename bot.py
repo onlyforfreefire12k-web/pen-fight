@@ -79,7 +79,7 @@ def _game_keyboard() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(
         [
             [InlineKeyboardButton("MINI LUDO", url=MINI_APP_URL)],
-            [InlineKeyboardButton("EXAMPLE", url=DRAW_DROP_URL)],
+            [InlineKeyboardButton("LOFIMUSIC", url=DRAW_DROP_URL)],
             [InlineKeyboardButton("SNAKE & LADDERS", url=SNAKE_LADDERS_URL)],
         ]
     )
