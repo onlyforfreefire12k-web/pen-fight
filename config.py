@@ -40,7 +40,7 @@ MINI_APP_URL = os.getenv(
 
 # Draw & Drop (second game)
 DRAW_DROP_URL = os.getenv(
-    "DRAW_DROP_URL", "https://example.com"
+    "DRAW_DROP_URL", "https://t.me/AnonymousDareBot/lofimusicplayer"
 )
 
 # Snake & Ladders (third game)
